@@ -1,8 +1,8 @@
 # The cask for onsi/homebrew-tap. scripts/release.sh fills in the version and checksum
 # and pushes it to the tap as Casks/mosaic.rb; edit this copy, never the tap's.
 cask "mosaic" do
-  version "2.0.0"
-  sha256 "24acd328704761b45bcae39b2f01039149bce5c8e00f26bc0e5067aa5bc0b053"
+  version "3.0.0"
+  sha256 "4b7ba751800d0bbc514db6de60b52ea19ef252a7ce99fd5af71418660e7d8557"
 
   url "https://github.com/onsi/mosaic/releases/download/v#{version}/Mosaic-#{version}.zip"
   name "Mosaic"
